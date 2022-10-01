@@ -44,4 +44,4 @@ You will be asked to do this for both, so make sure to get the accounts right an
 # You're all set up!
 Congratulations, if all went well -- you'll have a working copy of FoxxiBot waiting for you to tweak it as you'd like by adding your own commands, announcements, etc.
 
-To access the web panel in a default installation, just open your main browser and head to `http://localhost:25000`.
+To access the web panel in a standard installation, just open your main browser and head to `http://localhost:25000`.
