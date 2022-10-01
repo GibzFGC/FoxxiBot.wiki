@@ -7,4 +7,4 @@ Welcome and thank you for wanting to check out FoxxiBot. On the following pages,
 * .NET 6.0 (or newer) | [Link to Microsoft](https://dotnet.microsoft.com/en-us/download)
 
 # Join Our Discord
-Should you run into any issues, make sure to join our [Discord](https://discord.gg/TeRCVh2xBQ) and we'll happily help out
+Should you wish to help with the development / testing of the bot, discuss the bot or run into any issues, make sure to join our [Discord](https://discord.gg/TeRCVh2xBQ) and we'll happily help out
