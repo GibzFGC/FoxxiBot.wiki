@@ -3,7 +3,7 @@ FoxxiBot on Linux utilizes ..NET 6.0 to work. FoxxiBot itself is self-contained 
 
 On Linux, the bot requires a little more setup than Windows but the below guide should get you on your way.
 
-`Please note that this guide will be based on Ubuntu 21.10 and has not been tested on others but should still work where applicable`
+`Please note that this guide will be based on Ubuntu 21.10 & 22.04LTS and has not been tested on others but should still work where applicable`
 
 # Setting up .NET 6.0 on Linux
 First you will need to Install the .NET 6.0 SDK or the .NET 6.0 Runtime which is required to run the actual bot application under Linux.
@@ -25,7 +25,7 @@ sudo apt-get install -y apt-transport-https && \
 sudo apt-get update && \
 sudo apt-get install -y aspnetcore-runtime-6.0`
 
-That should be .NET installed on Ubuntu 21.10, it may also work for other distros.
+That should be .NET installed on Ubuntu 21.10 / 22.04LTS, it may also work for other distros.
 
 # Installing PHP
 While FoxxiBot on Windows has a pre-packaged version (8.1.X) -- Linux users will need to install their own and set it up a little bit
