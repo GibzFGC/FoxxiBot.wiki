@@ -45,3 +45,6 @@ You will be asked to do this for both, so make sure to get the accounts right an
 Congratulations, if all went well -- you'll have a working copy of FoxxiBot waiting for you to tweak it as you'd like by adding your own commands, announcements, etc.
 
 To access the web panel in a standard installation, just open your main browser and head to `http://localhost:25000`.
+
+# Important Information
+If you have set your own IP Address in the config file, you will need run the bot with Administrator privileges on Windows and make sure any firewalls on the system allow it to access the internet.
