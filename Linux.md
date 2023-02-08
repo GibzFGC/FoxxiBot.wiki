@@ -8,22 +8,8 @@ On Linux, the bot requires a little more setup than Windows but the below guide 
 # Setting up .NET 6.0 on Linux
 First you will need to Install the .NET 6.0 SDK or the .NET 6.0 Runtime which is required to run the actual bot application under Linux.
 
-From a Terminal > use the following command to add the .NET pathing
-`wget https://packages.microsoft.com/config/ubuntu/21.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
-sudo dpkg -i packages-microsoft-prod.deb
-rm packages-microsoft-prod.deb`
-
-From there, if you wish to install the .NET SDK (for development) -- use the same terminal to run the following
-`sudo apt-get update; \
-sudo apt-get install -y apt-transport-https && \
-sudo apt-get update && \
-sudo apt-get install -y dotnet-sdk-6.0`
-
-if you only want to run the bot, you can install the Runtime -- use the same terminal and run the following
-`sudo apt-get update; \
-sudo apt-get install -y apt-transport-https && \
-sudo apt-get update && \
-sudo apt-get install -y aspnetcore-runtime-6.0`
+From a Terminal > use the following command to install .NET 6.0
+`sudo apt install dotnet6`
 
 That should be .NET installed on Ubuntu 21.10 / 22.04LTS, it may also work for other distros.
 
