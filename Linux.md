@@ -8,8 +8,10 @@ On Linux, the bot requires a little more setup than Windows but the below guide 
 # Setting up .NET 6.0 on Linux
 First you will need to Install the .NET 6.0 SDK or the .NET 6.0 Runtime which is required to run the actual bot application under Linux.
 
-From a Terminal > use the following command to install .NET 6.0
+If you only want to be able to run the bot, then from a Terminal and use the following command to install .NET 6.0
 `sudo apt install dotnet6`
+
+If you would like to be able to develop / build the bot from source, open a Terminal and use the following command to install the .NET 6.0 SDK `dotnet-sdk-6.0`
 
 That should be .NET installed on Ubuntu 21.10 / 22.04LTS, it may also work for other distros.
 
