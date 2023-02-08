@@ -11,7 +11,7 @@ First you will need to Install the .NET 6.0 SDK or the .NET 6.0 Runtime which is
 If you only want to be able to run the bot, then from a Terminal and use the following command to install .NET 6.0
 `sudo apt install dotnet6`
 
-If you would like to be able to develop / build the bot from source, open a Terminal and use the following command to install the .NET 6.0 SDK `dotnet-sdk-6.0`
+If you would like to be able to develop / build the bot from source, open a Terminal and use the following command to install the .NET 6.0 SDK `sudo apt install dotnet-sdk-6.0`
 
 That should be .NET installed on Ubuntu 21.10 / 22.04LTS, it may also work for other distros.
 
