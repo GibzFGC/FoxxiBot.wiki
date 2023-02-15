@@ -71,7 +71,7 @@ The Redirect Port is used to allow the bot to OAuth through Twitch on initial st
 To make life easier, it should be the port that is used by the bot to connect after setup to the Web Panel -- the default port is 25000 if one isn't selected.
 
 ### Redirect URL
-The Redirect URL is used to send data from Twitch to your Bot via your main browser. If this is to be used on a personal machine, you can use `http://localhost:8080/redirect/` for quick setup on your Twitch Developer Application page and in the Bot.
+The Redirect URL is used to send data from Twitch to your Bot via your main browser. If this is to be used on a personal machine, you can use `http://localhost:25000/` for quick setup on your Twitch Developer Application page and in the Bot.
 
 If you need to set it up on a Server, then setup will be different and it would be best to join the Discord at that point for help.
 
