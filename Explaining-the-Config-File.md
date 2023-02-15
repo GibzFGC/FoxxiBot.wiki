@@ -1,4 +1,4 @@
-When starting up FoxxiBot for the first time, you'll be taken through an initial setup that generates a file named config.json. This file is the heart of how the bot loads.
+When starting up FoxxiBot for the first time, you'll be taken through an initial setup that generates a file named config.json. This file is the heart of how the bot loads and interacts with both it's environment and the service(s) you're using (Twitch, Discord).
 
 When you manually edit it, you will see options that are specific to use-cases that you may face -- below these extra settings will be outlined.
 
