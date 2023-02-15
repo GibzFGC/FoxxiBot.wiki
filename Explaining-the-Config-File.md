@@ -8,7 +8,7 @@ The debug option is for use when you feel the bot isn't working correctly, it wi
 If you report a bug in the Issues area here or in the Discord, you may be asked to activate Debug mode by setting it to true.
 
 # WebserverSLL (Default: false)
-The web server by default is set to not use SSL or HTTPS as most will use it from their own PC or Network and not require it but for use on a Server, you may find you have SSL and want to use it.
+The web server by default is set to not use SSL or HTTPS as most will use it from their own PC or Network and not require it but for use on a Server, you may have SSL Certification and want to use it. Setting this to true will make the bot load it's server and the web panel in HTTPS mode.
 
 This is for use where the bot is the main install on that Server / VM. It should NOT be used where an existing website is running and instead ran alongside for example Apache with a ReverseProxy to SSL it.
 
